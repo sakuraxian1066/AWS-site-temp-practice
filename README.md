@@ -1,2 +1,2 @@
 # AWS-site-temp-practice
-Temp storage for aws site test
+Test deployment of a static site with AWS S3
